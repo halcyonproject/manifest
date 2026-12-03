@@ -27,6 +27,7 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm845/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6375-6.1/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
@@ -59,6 +60,14 @@
   <project remote="halcyon" path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" groups="qcom,bengal515-vendor" />
   <project remote="lineage" path="hardware/qcom-caf/sm6225/dataipa" name="android_vendor_qcom_opensource_dataipa" groups="qcom,bengal515-vendor" revision="lineage-24.0-caf-sm8550" />
   <project remote="halcyon" path="hardware/qcom-caf/sm6225/display" name="hardware_qcom-caf_sm6225_display" groups="qcom" />
+  <!-- SM6375 6.1 -->
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/audio/agm" name="hardware_qcom-caf_sm6375-6.1_audio_agm" groups="qcom,blair-audio" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/audio/graphservices" name="hardware_qcom-caf_sm6375-6.1_audio_graphservices" groups="qcom" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/audio/pal" name="hardware_qcom-caf_sm6375-6.1_audio_pal" groups="qcom,blair-audio" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/audio/primary-hal" name="hardware_qcom-caf_sm6375-6.1_audio_primary-hal" groups="qcom,blair-audio" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/data-ipa-cfg-mgr" name="hardware_qcom-caf_sm6375-6.1_data-ipa-cfg-mgr" groups="qcom,blair-vendor" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/dataipa" name="hardware_qcom-caf_sm6375-6.1_dataipa" groups="qcom,blair-vendor" />
+  <project remote="halcyon" path="hardware/qcom-caf/sm6375-6.1/display" name="hardware_qcom-caf_sm6375-6.1_display" groups="qcom" />
   <!-- SM8150 -->
   <project remote="lineage" path="hardware/qcom-caf/sm8150/audio" name="android_hardware_qcom_audio" groups="qcom,msmnile" revision="lineage-24.0-caf-sm8150" />
   <project remote="lineage" path="hardware/qcom-caf/sm8150/display" name="android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8150" />
