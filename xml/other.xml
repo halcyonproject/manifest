@@ -64,8 +64,11 @@
   <project path="packages/apps/FMRadio" name="android_packages_apps_FMRadio" remote="lineage" />
   <project path="packages/apps/ManagedProvisioning" name="android_packages_apps_ManagedProvisioning" remote="lineage" />
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="lineage" />
+  <project path="packages/modules/CellBroadcastService" name="android_packages_modules_CellBroadcastService" remote="lineage" />
+  <project path="packages/modules/CrashRecovery" name="android_packages_modules_CrashRecovery" remote="lineage" />
   <project path="packages/modules/ImsMedia" name="android_packages_modules_ImsMedia" remote="lineage" />
   <project path="packages/modules/IntentResolver" name="android_packages_modules_IntentResolver" remote="lineage" />
+  <project path="packages/modules/Media" name="android_packages_modules_Media" remote="lineage" />
   <project path="packages/modules/NeuralNetworks" name="android_packages_modules_NeuralNetworks" remote="lineage" />
   <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="lineage" />
   <project path="packages/modules/Profiling" name="android_packages_modules_Profiling" remote="lineage" />
@@ -90,6 +93,7 @@
   <project path="prebuilts/tools-halcyon" name="android_prebuilts_tools-lineage" clone-depth="1" remote="lineage" />
 
   <!-- System -->
+  <project path="system/apex" name="android_system_apex" remote="lineage" />
   <project path="system/bpf" name="android_system_bpf" remote="lineage" />
   <project path="system/gsid" name="android_system_gsid" remote="lineage" />
   <project path="system/memory/libdmabufheap" name="android_system_memory_libdmabufheap" remote="lineage" />
