@@ -96,6 +96,7 @@
   <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" remote="halcyon" />
 
   <!-- Packages Services -->
+  <project path="packages/services/Telecomm" name="packages_services_Telecomm" remote="halcyon" />
   <project path="packages/services/Telephony" name="packages_services_Telephony" remote="halcyon" />
 
   <!-- System -->
